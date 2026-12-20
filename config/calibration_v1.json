@@ -1,0 +1,24 @@
+﻿{
+    "state_sha256":  {
+                         "augmented":  "6d84aee5efc3672a5f82cecb7bb30efb763fe73b6f0be75b43c46432ba927b58",
+                         "standard":  "2d279d28a6b2aa3cd6695d4419016176a734cb3aaa9b906f582ec3f65db9b2f0"
+                     },
+    "format_sha256":  "a1d2dcf028a8d02f40055788fd443a3cb5ed32792f81faaef9cca01248abfb90",
+    "calibration_sha256":  "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68",
+    "checkpoint_sha256":  {
+                              "augmented":  "abb2f33e5945a3588c66d3282fa9fd5199f9b72ad96b315f35a733d1333a7e32",
+                              "standard":  "95a46b914278e87e9d1ce479d56fa4328ad91ed6f8b1f151b219e56969b144db"
+                          },
+    "required_versions":  {
+                              "python":  "3.10.22",
+                              "torch":  "2.3.1+cu121",
+                              "transformers":  "4.46.3",
+                              "numpy":  "1.26.4"
+                          },
+    "max_length":  512,
+    "class_order":  [
+                        "A wins",
+                        "B wins",
+                        "Tie"
+                    ]
+}

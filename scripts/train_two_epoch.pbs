@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N preferencerank_two_epoch
+#PBS -l walltime=00:40:00
+#PBS -l select=1:ncpus=4:ngpus=1:mem=16gb:centos=amdepyc
+#PBS -l software=PYTHON
+#PBS -j oe
+set -euo pipefail
+cd "$PR_PROJECT_DIR"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
+exec "$PR_PYTHON" -B -m src.train_transformer_two_epoch --config config/two_epoch_a100.json --checkpoint checkpoint --initial standard_run/initial.safetensors --train train.jsonl.gz --dev development_validation.jsonl.gz --cache cache --output two_epoch_run

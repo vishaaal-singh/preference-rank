@@ -1,0 +1,202 @@
+{
+  "api_latency": {
+    "lightweight": {
+      "cold_http_ms": 642.2173999999359,
+      "cold_engine_ms": 632.9288999995697,
+      "warm_http_samples_ms": [
+        7.750400000077207,
+        18.761000000267813,
+        24.57310000045254,
+        30.17580000050657,
+        32.56890000011481
+      ],
+      "warm_median_ms": 24.57310000045254,
+      "warm_p95_ms": 32.09028000019316,
+      "probabilities": [
+        0.4043014030029227,
+        0.3475590843113927,
+        0.24813951268568463
+      ],
+      "configuration": "M3 symmetric",
+      "final_tv": 0.0
+    },
+    "contextual": {
+      "cold_http_ms": 7951.137900000504,
+      "cold_engine_ms": 7947.617199999513,
+      "warm_http_samples_ms": [
+        211.0432999998011,
+        190.10180000077526,
+        240.05919999945036,
+        221.65459999996528,
+        221.30549999928917
+      ],
+      "warm_median_ms": 221.30549999928917,
+      "warm_p95_ms": 236.37827999955334,
+      "probabilities": [
+        0.3238424430603727,
+        0.3236106999018832,
+        0.352546857037744
+      ],
+      "configuration": "E4",
+      "final_tv": 0.0
+    }
+  },
+  "concurrent_smoke": {
+    "requests": 3,
+    "workers": 3,
+    "elapsed_seconds": 0.9513173999994251,
+    "request_ms": [
+      18.35990000017773,
+      268.46019999993587,
+      21.98820000012347
+    ],
+    "all_successful": true
+  },
+  "initial_health": {
+    "status": "ok",
+    "device": "cpu",
+    "loaded_artifacts": []
+  },
+  "final_health": {
+    "status": "ok",
+    "device": "cpu",
+    "loaded_artifacts": [
+      "augmented",
+      "m3"
+    ]
+  },
+  "comparison_endpoint": true,
+  "research_endpoint": true,
+  "ui_http_status": 200,
+  "method": "Loopback HTTP; first request per mode in fresh backend; five sequential warm requests, three concurrent mixed requests. Cold model loads included.",
+  "initial_smoke": {
+    "api_latency": {
+      "lightweight": {
+        "cold_http_ms": 965.5408999997235,
+        "cold_engine_ms": 957.6035000000047,
+        "warm_http_samples_ms": [
+          37.71729999971285,
+          37.60639999927662,
+          12.449699999706354,
+          29.40960000069026,
+          20.070900000064285
+        ],
+        "warm_median_ms": 29.40960000069026,
+        "warm_p95_ms": 37.695119999625604,
+        "probabilities": [
+          0.4043014030029227,
+          0.3475590843113927,
+          0.24813951268568463
+        ],
+        "configuration": "M3 symmetric",
+        "final_tv": 0.0
+      },
+      "contextual": {
+        "cold_http_ms": 13861.72869999973,
+        "cold_engine_ms": 13835.781400000087,
+        "warm_http_samples_ms": [
+          225.34410000025673,
+          226.11380000034842,
+          310.4222000001755,
+          274.55449999979464,
+          242.9824999999255
+        ],
+        "warm_median_ms": 242.9824999999255,
+        "warm_p95_ms": 303.24866000009933,
+        "probabilities": [
+          0.3238424430603727,
+          0.3236106999018832,
+          0.352546857037744
+        ],
+        "configuration": "E4",
+        "final_tv": 0.0
+      }
+    },
+    "concurrent_smoke": {
+      "requests": 3,
+      "workers": 3,
+      "elapsed_seconds": 0.8013473999999405,
+      "request_ms": [
+        34.05230000043957,
+        208.60179999999673,
+        20.775500000127067
+      ],
+      "all_successful": true
+    },
+    "initial_health": {
+      "status": "ok",
+      "device": "cpu",
+      "loaded_artifacts": []
+    },
+    "final_health": {
+      "status": "ok",
+      "device": "cpu",
+      "loaded_artifacts": [
+        "augmented",
+        "m3"
+      ]
+    },
+    "comparison_endpoint": true,
+    "research_endpoint": true,
+    "ui_http_status": 200,
+    "method": "Loopback HTTP; first request per mode in fresh backend; five sequential warm requests, three concurrent mixed requests. Cold model loads included."
+  },
+  "unit_tests": {
+    "passed": 69,
+    "existing": 59,
+    "new": 10,
+    "seconds": 13.407
+  },
+  "application_qa": {
+    "unit_tests": {
+      "passed": 71,
+      "existing": 69,
+      "added": 2,
+      "seconds": 14.133
+    },
+    "swap_equivariance": {
+      "lightweight": {
+        "original": [
+          0.4043014030029227,
+          0.3475590843113927,
+          0.24813951268568463
+        ],
+        "swapped": [
+          0.3475590843113927,
+          0.4043014030029227,
+          0.24813951268568463
+        ],
+        "mapped_tv": 0.0,
+        "original_preference": "A wins",
+        "swapped_preference": "B wins",
+        "raw_tv": 0.14262163982831375
+      },
+      "contextual": {
+        "original": [
+          0.3238424430603727,
+          0.3236106999018832,
+          0.352546857037744
+        ],
+        "swapped": [
+          0.3236106999018832,
+          0.3238424430603727,
+          0.352546857037744
+        ],
+        "mapped_tv": 0.0,
+        "original_preference": "Tie",
+        "swapped_preference": "Tie",
+        "raw_tv": 0.23586535453796387
+      }
+    },
+    "browser": "Chrome, actual live Gradio controls",
+    "screenshots": [
+      "reports/figures/application/bias-analysis.png",
+      "reports/figures/application/contextual-swapped.png",
+      "reports/figures/application/model-comparison.png",
+      "reports/figures/application/preference-original.png",
+      "reports/figures/application/preference-swapped.png",
+      "reports/figures/application/research-figures.png",
+      "reports/figures/application/research-results.png"
+    ]
+  }
+}

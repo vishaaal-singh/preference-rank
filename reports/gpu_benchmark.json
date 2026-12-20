@@ -1,0 +1,464 @@
+{
+  "seed": 42,
+  "status": "completed",
+  "checkpoint_revision": "a36c739020e01763fe789b4b85e2df55d6180012",
+  "gpu": {
+    "model": "Tesla V100-PCIE-32GB",
+    "vram_gib": 31.7325439453125,
+    "compute_capability": [
+      7,
+      0
+    ],
+    "bf16_supported": true,
+    "cuda_runtime": "12.1",
+    "driver_version_from_nvidia_smi": "550.90.07",
+    "native_bf16_verified": false
+  },
+  "precision": "fp16",
+  "effective_batch_size": 16,
+  "total_parameters": 141897219,
+  "trainable_parameters": 141897219,
+  "versions": {
+    "torch": "2.3.1+cu121",
+    "transformers": "4.46.3",
+    "numpy": "1.26.4"
+  },
+  "sample_sha256": "b96447b045e56e38aef470d7ccd84431a17f17aec9d05ae92aca290ccfad3c5d",
+  "cases": [
+    {
+      "sequence_length": 512,
+      "microbatch": 8,
+      "gradient_accumulation": 2,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.21073127072304487,
+      "examples_per_second": 75.92608322961293,
+      "peak_allocated_gib": 4.902273178100586,
+      "peak_reserved_gib": 5.46875,
+      "losses": [
+        1.0361343026161194,
+        1.0296114087104797,
+        1.0418258905410767
+      ],
+      "actual_padded_lengths": [
+        512,
+        512
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 512,
+      "microbatch": 8,
+      "gradient_accumulation": 2,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.21242815721780062,
+      "examples_per_second": 75.3195819685775,
+      "peak_allocated_gib": 4.906179428100586,
+      "peak_reserved_gib": 5.47265625,
+      "losses": [
+        1.1318872570991516,
+        1.070648968219757,
+        1.081773817539215
+      ],
+      "actual_padded_lengths": [
+        512,
+        512
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 8,
+      "gradient_accumulation": 2,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.11896474659442902,
+      "examples_per_second": 134.49362485969655,
+      "peak_allocated_gib": 3.3214025497436523,
+      "peak_reserved_gib": 4.162109375,
+      "losses": [
+        1.0585346221923828,
+        1.0637370347976685,
+        1.0625393688678741
+      ],
+      "actual_padded_lengths": [
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 8,
+      "gradient_accumulation": 2,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.11656443029642105,
+      "examples_per_second": 137.26314244673367,
+      "peak_allocated_gib": 3.3214025497436523,
+      "peak_reserved_gib": 4.162109375,
+      "losses": [
+        1.1276007890701294,
+        1.096489667892456,
+        1.1004905104637146
+      ],
+      "actual_padded_lengths": [
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 512,
+      "microbatch": 4,
+      "gradient_accumulation": 4,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.24694972578436136,
+      "examples_per_second": 64.79051535360415,
+      "peak_allocated_gib": 3.5963878631591797,
+      "peak_reserved_gib": 4.08984375,
+      "losses": [
+        1.0554439276456833,
+        1.0671583414077759,
+        1.0339095294475555
+      ],
+      "actual_padded_lengths": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 512,
+      "microbatch": 4,
+      "gradient_accumulation": 4,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.25022731721401215,
+      "examples_per_second": 63.94185965841477,
+      "peak_allocated_gib": 3.5963878631591797,
+      "peak_reserved_gib": 4.08984375,
+      "losses": [
+        1.0950388312339783,
+        1.123120278120041,
+        1.0774025619029999
+      ],
+      "actual_padded_lengths": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 4,
+      "gradient_accumulation": 4,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.2021762654185295,
+      "examples_per_second": 79.13886413362147,
+      "peak_allocated_gib": 2.9032387733459473,
+      "peak_reserved_gib": 3.60546875,
+      "losses": [
+        1.0648881644010544,
+        1.0778466314077377,
+        1.0336214900016785
+      ],
+      "actual_padded_lengths": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 4,
+      "gradient_accumulation": 4,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.21267597004771233,
+      "examples_per_second": 75.23181860372149,
+      "peak_allocated_gib": 2.9032387733459473,
+      "peak_reserved_gib": 3.60546875,
+      "losses": [
+        1.0894820392131805,
+        1.1014834940433502,
+        1.1054514944553375
+      ],
+      "actual_padded_lengths": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 512,
+      "microbatch": 2,
+      "gradient_accumulation": 8,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.40467712841928005,
+      "examples_per_second": 39.5376928330445,
+      "peak_allocated_gib": 2.9479618072509766,
+      "peak_reserved_gib": 3.77734375,
+      "losses": [
+        1.0533385574817657,
+        1.0602967292070389,
+        1.0345489531755447
+      ],
+      "actual_padded_lengths": [
+        512,
+        512,
+        512,
+        512,
+        512,
+        408,
+        512,
+        511
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 512,
+      "microbatch": 2,
+      "gradient_accumulation": 8,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.3821638012304902,
+      "examples_per_second": 41.86686428302009,
+      "peak_allocated_gib": 2.9440555572509766,
+      "peak_reserved_gib": 3.77734375,
+      "losses": [
+        1.1063616946339607,
+        1.0859798341989517,
+        1.1088009476661682
+      ],
+      "actual_padded_lengths": [
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 2,
+      "gradient_accumulation": 8,
+      "workload": "dynamic",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.4077584659680724,
+      "examples_per_second": 39.23891552322252,
+      "peak_allocated_gib": 2.878328800201416,
+      "peak_reserved_gib": 3.37109375,
+      "losses": [
+        1.059222161769867,
+        1.0673718303442001,
+        1.0748803466558456
+      ],
+      "actual_padded_lengths": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    },
+    {
+      "sequence_length": 256,
+      "microbatch": 2,
+      "gradient_accumulation": 8,
+      "workload": "maximum",
+      "precision": "fp16",
+      "status": "ok",
+      "warmup_steps": 2,
+      "measured_steps": 3,
+      "median_step_seconds": 0.4120882488787174,
+      "examples_per_second": 38.82663493447248,
+      "peak_allocated_gib": 2.878328800201416,
+      "peak_reserved_gib": 3.37109375,
+      "losses": [
+        1.1036113426089287,
+        1.0856670439243317,
+        1.0800759047269821
+      ],
+      "actual_padded_lengths": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "finite_forward_backward_and_update": true
+    }
+  ],
+  "verified_remote_result_sha256": "cb934a3a52e6ff270270d25d2138b20cf1fa11035f9956d43f1a8d5a4ecd88db",
+  "scheduler": {
+    "pbs_version": "2024.1.5",
+    "attempts": [
+      {
+        "request": "A100-family, debug",
+        "status": "cancelled_while_queued",
+        "eligible_wait_seconds_at_cancellation": 170,
+        "reason": "Insufficient amount of resource: ngpus"
+      },
+      {
+        "request": "V100-family, standard",
+        "status": "submission_rejected",
+        "reason": "Departmental project maximum number of jobs already in standard queue"
+      },
+      {
+        "request": "V100-family, debug",
+        "status": "finished_failed",
+        "queue_wait_seconds": 1,
+        "eligible_seconds": 3,
+        "job_wall_seconds": 2,
+        "exit_status": 1,
+        "reason": "Python interpreter required GLIBC_2.28 and GLIBC_2.25?2.27 unavailable on compute node"
+      },
+      {
+        "request": "V100-family, debug, compatible environment",
+        "status": "finished_success",
+        "queue_wait_seconds": 1,
+        "eligible_seconds": 3,
+        "job_wall_seconds": 117,
+        "exit_status": 0
+      }
+    ],
+    "production_queue_admission": "unverified; standard project job-count limit rejected the benchmark"
+  },
+  "environment": {
+    "python": "3.10.22",
+    "torch": "2.3.1+cu121",
+    "cuda_runtime": "12.1",
+    "transformers": "4.46.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "sentencepiece": "0.2.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "0.36.2",
+    "tokenizers": "0.20.3",
+    "accelerate": "1.1.0",
+    "scikit_learn": "absent in V100 base; not needed for benchmark",
+    "compatibility": "Isolated venv using existing Python 3.10/CUDA base read-only, with glibc-compatible SentencePiece overlay",
+    "pip_check_warning": "Inherited unrelated m3docrag setuptools pin; benchmark imports, NumPy bridge and GPU tests succeeded",
+    "sample_token_ids_matched_local_256_and_512": true
+  },
+  "recommended_configuration": {
+    "gpu": "Tesla V100-PCIE-32GB",
+    "maximum_length": 512,
+    "microbatch": 8,
+    "gradient_accumulation": 2,
+    "effective_batch": 16,
+    "precision": "fp16",
+    "gradient_checkpointing": false,
+    "dynamic_padding": true,
+    "initial_epochs_per_run": 1,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "measured_min_rate": 75.3195819685775,
+    "measured_max_reserved_gib": 5.47265625,
+    "measured_headroom_gib": 26.2598876953125,
+    "measured_headroom_fraction": 0.8275380549560882
+  },
+  "runtime_scenarios": [
+    {
+      "training_throughput_factor": 1,
+      "epochs_per_run": 1,
+      "assumed_training_examples_per_second": 75.3195819685775,
+      "single_epoch_hours": 0.16956266292366004,
+      "both_training_runs_hours": 0.3391253258473201,
+      "estimated_inference_hours": 0.141991258351433,
+      "total_with_15_percent_overhead_hours": 0.553284071828566
+    },
+    {
+      "training_throughput_factor": 1,
+      "epochs_per_run": 2,
+      "assumed_training_examples_per_second": 75.3195819685775,
+      "single_epoch_hours": 0.16956266292366004,
+      "both_training_runs_hours": 0.6782506516946402,
+      "estimated_inference_hours": 0.1568243494682732,
+      "total_with_15_percent_overhead_hours": 0.9603362513373502
+    },
+    {
+      "training_throughput_factor": 0.5,
+      "epochs_per_run": 1,
+      "assumed_training_examples_per_second": 37.65979098428875,
+      "single_epoch_hours": 0.3391253258473201,
+      "both_training_runs_hours": 0.6782506516946402,
+      "estimated_inference_hours": 0.283982516702866,
+      "total_with_15_percent_overhead_hours": 1.106568143657132
+    },
+    {
+      "training_throughput_factor": 0.5,
+      "epochs_per_run": 2,
+      "assumed_training_examples_per_second": 37.65979098428875,
+      "single_epoch_hours": 0.3391253258473201,
+      "both_training_runs_hours": 1.3565013033892803,
+      "estimated_inference_hours": 0.3136486989365464,
+      "total_with_15_percent_overhead_hours": 1.9206725026747005
+    }
+  ],
+  "runtime_assumptions": {
+    "inference_rate_relative_to_training": 2,
+    "runtime_overhead_fraction": 0.15,
+    "estimated_not_measured_full_epoch": true,
+    "queue_wait_excluded": true
+  }
+}

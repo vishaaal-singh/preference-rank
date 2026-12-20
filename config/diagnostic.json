@@ -1,0 +1,15 @@
+﻿{
+    "final_file_sha256":  "6232b7d36c2cd7827b86b1516c16acf5e005ba27c3790b907d09835f3517d598",
+    "sample_count":  128,
+    "initial_file_sha256":  "ef467255df1b864813e4c11ccc8632b22c89559d1d92d08cb58ffbaba01b6472",
+    "warmup_updates":  10,
+    "initial_state_sha256":  "b7b55744571ac31fc308bc671bcd9e36bb417b82bc2fc90cd21c2e2f3e72a68d",
+    "max_updates":  200,
+    "evaluation_steps":  [
+                             25,
+                             50,
+                             100,
+                             150,
+                             200
+                         ]
+}

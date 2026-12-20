@@ -1,0 +1,9 @@
+﻿# Install into ignored models/application/python-deps, not either research environment.
+gradio==5.49.1
+fastapi==0.116.1
+uvicorn==0.35.0
+httpx==0.28.1
+pydantic==2.11.7
+numpy==1.26.4
+pandas==2.3.3
+huggingface-hub==0.36.0

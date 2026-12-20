@@ -1,0 +1,1 @@
+﻿"""Local PreferenceRank application."""

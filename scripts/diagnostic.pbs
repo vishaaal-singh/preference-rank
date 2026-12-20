@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N preferencerank_diagnostic
+#PBS -l walltime=00:20:00
+#PBS -l select=1:ncpus=4:ngpus=1:mem=16gb:centos=amdepyc
+#PBS -l software=PYTHON
+#PBS -j oe
+set -euo pipefail
+cd "$PR_PROJECT_DIR"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+exec "$PR_PYTHON" -B -m src.transformer_diagnostic --config config/diagnostic.json --standard-config config/standard_a100.json --checkpoint checkpoint --initial standard_run/initial.safetensors --final standard_run/final/model.safetensors --train train.jsonl.gz --cache cache --output diagnostic_run

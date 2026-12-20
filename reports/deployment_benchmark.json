@@ -1,0 +1,429 @@
+{
+  "benchmark": {
+    "lightweight": {
+      "mode": "lightweight",
+      "device": "cpu",
+      "engine_initialization_seconds": 0.005540399999517831,
+      "model_loading_seconds": 0.2919558000003235,
+      "first_prediction_ms": 937.9335000003266,
+      "rss_before_mib": 284.0703125,
+      "rss_after_load_mib": 315.14453125,
+      "rss_sampled_peak_mib": 317.36328125,
+      "system_memory_total_gib": 15.729286193847656,
+      "system_memory_available_before_gib": 4.620418548583984,
+      "gpu_memory_usage": null,
+      "cuda_available": false,
+      "cpu_threads": 2,
+      "warmups": 3,
+      "timed_iterations": 10,
+      "timing_includes_preprocessing": true,
+      "software": {
+        "python": "3.11.9",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "sklearn": "1.8.0",
+        "torch": "2.7.1+cpu",
+        "transformers": "4.57.3"
+      },
+      "hardware": {
+        "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpu_count": 8,
+        "physical_cpu_count": 4,
+        "platform": "Windows-10-10.0.26300-SP0"
+      },
+      "cases": {
+        "short": {
+          "characters": 68,
+          "ordinary": {
+            "median_ms": 7.927000000108819,
+            "p95_ms": 13.208620000068546,
+            "samples_ms": [
+              9.24970000050962,
+              6.773099999918486,
+              6.911999999829277,
+              11.79489999958605,
+              6.677700000182085,
+              8.246200000030512,
+              11.391199999707169,
+              7.607800000187126,
+              6.534400000418827,
+              14.365300000463321
+            ],
+            "truncation": null
+          },
+          "symmetric": {
+            "median_ms": 10.730600000442791,
+            "p95_ms": 15.96351999996841,
+            "samples_ms": [
+              7.974600000125065,
+              14.692800000375428,
+              11.303399999633257,
+              8.941600000071048,
+              17.0031999996354,
+              14.130499999737367,
+              6.158200000754732,
+              10.63120000071649,
+              8.25410000015836,
+              10.830000000169093
+            ],
+            "truncation": null
+          },
+          "symmetric_overhead_ratio": 1.3536773054491593
+        },
+        "medium": {
+          "characters": 4336,
+          "ordinary": {
+            "median_ms": 8.37725000019418,
+            "p95_ms": 12.804189999724256,
+            "samples_ms": [
+              10.001200000260724,
+              11.786799999754294,
+              13.636599999699683,
+              6.570600000486593,
+              7.832299999790848,
+              6.944599999769707,
+              8.474199999909615,
+              8.280300000478746,
+              5.59860000066692,
+              10.587900000246009
+            ],
+            "truncation": null
+          },
+          "symmetric": {
+            "median_ms": 12.223699999594828,
+            "p95_ms": 16.420744999868475,
+            "samples_ms": [
+              14.747700000043551,
+              16.375700000025972,
+              16.457599999739614,
+              8.40410000000702,
+              13.568100000156846,
+              10.040099999969243,
+              7.6705999999830965,
+              7.21239999984391,
+              12.018999999781954,
+              12.428399999407702
+            ],
+            "truncation": null
+          },
+          "symmetric_overhead_ratio": 1.4591542569830778
+        },
+        "long": {
+          "characters": 51925,
+          "ordinary": {
+            "median_ms": 19.952749999902153,
+            "p95_ms": 20.50836500047808,
+            "samples_ms": [
+              11.755499999708263,
+              10.381199999756063,
+              10.463399999935064,
+              13.054600000032224,
+              19.907599999896775,
+              20.27170000019396,
+              20.05760000065493,
+              20.068300000275485,
+              19.99789999990753,
+              20.70200000071054
+            ],
+            "truncation": null
+          },
+          "symmetric": {
+            "median_ms": 34.419599999637285,
+            "p95_ms": 34.743405000290295,
+            "samples_ms": [
+              34.044799999719544,
+              18.121099999916623,
+              25.82890000030602,
+              17.914600000040082,
+              34.32559999964724,
+              34.51359999962733,
+              34.71750000062457,
+              34.715800000412855,
+              34.640699999727076,
+              34.7646000000168
+            ],
+            "truncation": null
+          },
+          "symmetric_overhead_ratio": 1.7250554434755148
+        }
+      }
+    },
+    "contextual": {
+      "mode": "contextual",
+      "device": "cpu",
+      "engine_initialization_seconds": 0.007499800000005052,
+      "model_loading_seconds": 6.819538400000056,
+      "first_prediction_ms": 7057.75100000028,
+      "rss_before_mib": 283.07421875,
+      "rss_after_load_mib": 999.1875,
+      "rss_sampled_peak_mib": 1193.99609375,
+      "system_memory_total_gib": 15.729286193847656,
+      "system_memory_available_before_gib": 5.466453552246094,
+      "gpu_memory_usage": null,
+      "cuda_available": false,
+      "cpu_threads": 2,
+      "warmups": 3,
+      "timed_iterations": 10,
+      "timing_includes_preprocessing": true,
+      "software": {
+        "python": "3.11.9",
+        "numpy": "1.26.4",
+        "scipy": "1.15.3",
+        "sklearn": "1.8.0",
+        "torch": "2.7.1+cpu",
+        "transformers": "4.57.3"
+      },
+      "hardware": {
+        "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpu_count": 8,
+        "physical_cpu_count": 4,
+        "platform": "Windows-10-10.0.26300-SP0"
+      },
+      "cases": {
+        "short": {
+          "characters": 68,
+          "ordinary": {
+            "median_ms": 151.12544999965394,
+            "p95_ms": 206.82734499982865,
+            "samples_ms": [
+              128.36570000035863,
+              145.10769999924378,
+              142.22919999974692,
+              154.63739999995596,
+              156.36840000024677,
+              123.65000000045256,
+              162.6670000005106,
+              177.11750000034954,
+              147.61349999935192,
+              231.13539999940258
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 23,
+              "encoded_tokens": 23,
+              "original_content_tokens": [
+                3,
+                6,
+                4
+              ],
+              "retained_content_tokens": [
+                3,
+                6,
+                4
+              ],
+              "dropped_turns": 0,
+              "truncated": false
+            }
+          },
+          "symmetric": {
+            "median_ms": 206.24445000021296,
+            "p95_ms": 254.76327000023957,
+            "samples_ms": [
+              216.07109999968088,
+              256.2327000005098,
+              193.73720000021422,
+              175.67289999988134,
+              150.40890000000218,
+              209.94620000055875,
+              177.5697000002765,
+              252.9672999999093,
+              202.54269999986718,
+              221.49379999973462
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 23,
+              "encoded_tokens": 23,
+              "original_content_tokens": [
+                3,
+                6,
+                4
+              ],
+              "retained_content_tokens": [
+                3,
+                6,
+                4
+              ],
+              "dropped_turns": 0,
+              "truncated": false
+            }
+          },
+          "symmetric_overhead_ratio": 1.3647234797361083
+        },
+        "medium": {
+          "characters": 4336,
+          "ordinary": {
+            "median_ms": 832.3230000000876,
+            "p95_ms": 997.2165550001135,
+            "samples_ms": [
+              670.0993000004019,
+              848.2197000002998,
+              816.4262999998755,
+              1025.1175000003059,
+              657.194299999901,
+              775.8120999997118,
+              963.1153999998787,
+              931.3308999999208,
+              761.4690000000337,
+              867.9545000004509
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 756,
+              "encoded_tokens": 512,
+              "original_content_tokens": [
+                6,
+                350,
+                390
+              ],
+              "retained_content_tokens": [
+                6,
+                243,
+                243
+              ],
+              "dropped_turns": 0,
+              "truncated": true
+            }
+          },
+          "symmetric": {
+            "median_ms": 1477.4184499997318,
+            "p95_ms": 1641.819724999823,
+            "samples_ms": [
+              1391.3656000004266,
+              1346.5001000004122,
+              1323.9799000002677,
+              1233.5103000004892,
+              1527.980099999695,
+              1624.3101999998544,
+              1581.6376000002492,
+              1656.1456999997972,
+              1426.8567999997686,
+              1619.1686000001937
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 756,
+              "encoded_tokens": 512,
+              "original_content_tokens": [
+                6,
+                350,
+                390
+              ],
+              "retained_content_tokens": [
+                6,
+                243,
+                243
+              ],
+              "dropped_turns": 0,
+              "truncated": true
+            }
+          },
+          "symmetric_overhead_ratio": 1.7750542157306433
+        },
+        "long": {
+          "characters": 51925,
+          "ordinary": {
+            "median_ms": 923.4295999999631,
+            "p95_ms": 952.0526400000563,
+            "samples_ms": [
+              736.9144999993296,
+              915.4595999998492,
+              818.6135999994804,
+              937.8512000002956,
+              963.6719999998604,
+              879.0762999997241,
+              931.399600000077,
+              817.1150999996826,
+              932.1464000004198,
+              934.7445000003063
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 9464,
+              "encoded_tokens": 512,
+              "original_content_tokens": [
+                4,
+                4500,
+                4950
+              ],
+              "retained_content_tokens": [
+                4,
+                244,
+                244
+              ],
+              "dropped_turns": 0,
+              "truncated": true
+            }
+          },
+          "symmetric": {
+            "median_ms": 1699.4679499994163,
+            "p95_ms": 1851.9428750003044,
+            "samples_ms": [
+              1496.0200000004988,
+              1572.5924999997005,
+              1828.0715000000782,
+              1871.4740000004895,
+              1722.699200000534,
+              1800.168499999927,
+              1697.1264999992854,
+              1701.8093999995472,
+              1571.6982000003554,
+              1612.7484000007826
+            ],
+            "truncation": {
+              "max_tokens": 512,
+              "full_tokens": 9464,
+              "encoded_tokens": 512,
+              "original_content_tokens": [
+                4,
+                4500,
+                4950
+              ],
+              "retained_content_tokens": [
+                4,
+                244,
+                244
+              ],
+              "dropped_turns": 0,
+              "truncated": true
+            }
+          },
+          "symmetric_overhead_ratio": 1.8403871285905111
+        }
+      }
+    }
+  },
+  "verified_artifacts": {
+    "transformer": {
+      "standard": {
+        "weight_sha256": "95a46b914278e87e9d1ce479d56fa4328ad91ed6f8b1f151b219e56969b144db",
+        "weight_bytes": 567601628,
+        "config_sha256": "e732a87083fc889ba3063d3cb642ca46fe7909d0f4562dc7b31e8ddf3b5a6d2e"
+      },
+      "augmented": {
+        "weight_sha256": "abb2f33e5945a3588c66d3282fa9fd5199f9b72ad96b315f35a733d1333a7e32",
+        "weight_bytes": 567601628,
+        "config_sha256": "e732a87083fc889ba3063d3cb642ca46fe7909d0f4562dc7b31e8ddf3b5a6d2e"
+      }
+    },
+    "classical": {
+      "vectorizer.joblib": "1cc8965b0d2c6426128b3219c332a2897ea1bf7a456419fb74990e5024763dc7",
+      "scaler.joblib": "08bfba47ca0ce967d51d2404063ce517b37790a407c4ad4e72015cf459c052e0",
+      "m2_classifier.joblib": "d319d6ea88b8b52af7aa38e93052587c9150351374e6d81204163e94ed758d14",
+      "m3_classifier.joblib": "85254847572c842cd760482881506a5bce4b707e984e44fc5cd371eaf308a3b8"
+    },
+    "temperatures_sha256": "e9440beb92898c2d1f66f043163334dfa31d0970ef0fda7e71e38e0e2ed6b57c",
+    "frozen_sources_verified": true
+  },
+  "tests": {
+    "passed": 59,
+    "failed": 0
+  },
+  "test_dataset_accessed": false,
+  "method": "Separate fresh processes, CPU with two torch/BLAS threads. Three warmups and ten alternating timed ordinary/symmetric predictions per synthetic input. Timing includes validation, feature extraction or tokenization, model inference, mapping and frozen temperature. Peak RSS sampled every 15 ms; no GPU available.",
+  "limitations": [
+    "Local CPU uses FP32 and Transformers 4.57.3, whereas PADUM research inference used FP16 and Transformers 4.46.3. Deployment parity checked on an existing development example per checkpoint with absolute tolerance 0.005 to GPU probabilities and 1e-6 to the frozen CPU pipeline.",
+    "Ten samples per case characterize this computer under current load; no concurrent throughput or production capacity measured.",
+    "RSS is process memory including Python and dependencies, not exclusively model weights. Model loading measurements include artifact integrity checks and CPU state verification."
+  ]
+}

@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N preferencerank_smoke
+#PBS -l walltime=00:15:00
+#PBS -l select=1:ncpus=4:ngpus=1:mem=16gb
+#PBS -l software=PYTHON
+#PBS -j oe
+
+set -euo pipefail
+: "${PR_PROJECT_DIR:?Set the scratch project directory explicitly}"
+: "${PR_PYTHON:?Set the isolated scratch Python path explicitly}"
+: "${PR_CHECKPOINT:?Set the staged checkpoint directory explicitly}"
+: "${PR_OUTPUT:?Set the private scratch benchmark JSON path explicitly}"
+
+cd "$PR_PROJECT_DIR"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
+args=(--checkpoint "$PR_CHECKPOINT" --output "$PR_OUTPUT" --seconds 660)
+if [[ -n "${PR_SAMPLE:-}" ]]; then args+=(--sample "$PR_SAMPLE"); fi
+exec "$PR_PYTHON" -B -m src.gpu_benchmark "${args[@]}"

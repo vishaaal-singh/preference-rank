@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "class_order": [
+    "A wins",
+    "B wins",
+    "Tie"
+  ],
+  "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68",
+  "probability_floor": 1e-15,
+  "models": {
+    "M2": {
+      "temperature": 1.022584443169424,
+      "input_kind": "logits",
+      "identity_nll": 1.0406623232302996,
+      "fitted_nll": 1.0406368713355956,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 19,
+      "function_evaluations": 19,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "d319d6ea88b8b52af7aa38e93052587c9150351374e6d81204163e94ed758d14",
+      "inference": "ordinary",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68",
+      "feature_artifact_sha256": {
+        "vectorizer.joblib": "1cc8965b0d2c6426128b3219c332a2897ea1bf7a456419fb74990e5024763dc7"
+      }
+    },
+    "M3": {
+      "temperature": 1.0467389042269346,
+      "input_kind": "logits",
+      "identity_nll": 1.0314852186900958,
+      "fitted_nll": 1.0313588891255177,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 18,
+      "function_evaluations": 18,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "85254847572c842cd760482881506a5bce4b707e984e44fc5cd371eaf308a3b8",
+      "inference": "ordinary",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68",
+      "feature_artifact_sha256": {
+        "vectorizer.joblib": "1cc8965b0d2c6426128b3219c332a2897ea1bf7a456419fb74990e5024763dc7",
+        "scaler.joblib": "08bfba47ca0ce967d51d2404063ce517b37790a407c4ad4e72015cf459c052e0"
+      }
+    },
+    "M3 symmetric": {
+      "temperature": 0.9518142868566009,
+      "input_kind": "probabilities",
+      "identity_nll": 1.0266487530114154,
+      "fitted_nll": 1.0265041693051065,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 25,
+      "function_evaluations": 25,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "85254847572c842cd760482881506a5bce4b707e984e44fc5cd371eaf308a3b8",
+      "inference": "symmetric",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68",
+      "feature_artifact_sha256": {
+        "vectorizer.joblib": "1cc8965b0d2c6426128b3219c332a2897ea1bf7a456419fb74990e5024763dc7",
+        "scaler.joblib": "08bfba47ca0ce967d51d2404063ce517b37790a407c4ad4e72015cf459c052e0"
+      }
+    },
+    "E1": {
+      "temperature": 1.4366114298120718,
+      "input_kind": "logits",
+      "identity_nll": 1.062518773916331,
+      "fitted_nll": 1.0552809212335148,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 27,
+      "function_evaluations": 27,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "95a46b914278e87e9d1ce479d56fa4328ad91ed6f8b1f151b219e56969b144db",
+      "inference": "ordinary",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68"
+    },
+    "E2": {
+      "temperature": 1.1357580594162116,
+      "input_kind": "probabilities",
+      "identity_nll": 1.042350596134218,
+      "fitted_nll": 1.0414391528353357,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 19,
+      "function_evaluations": 19,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "95a46b914278e87e9d1ce479d56fa4328ad91ed6f8b1f151b219e56969b144db",
+      "inference": "symmetric",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68"
+    },
+    "E3": {
+      "temperature": 1.4208012040806264,
+      "input_kind": "logits",
+      "identity_nll": 1.0581941762954385,
+      "fitted_nll": 1.0508410004473823,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 25,
+      "function_evaluations": 25,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "abb2f33e5945a3588c66d3282fa9fd5199f9b72ad96b315f35a733d1333a7e32",
+      "inference": "ordinary",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68"
+    },
+    "E4": {
+      "temperature": 1.1912126312467617,
+      "input_kind": "probabilities",
+      "identity_nll": 1.0417411096688736,
+      "fitted_nll": 1.0398986393290468,
+      "converged": true,
+      "optimizer_message": "Solution found.",
+      "iterations": 26,
+      "function_evaluations": 26,
+      "identity_fallback": false,
+      "log_temperature_bounds": [
+        -8.0,
+        8.0
+      ],
+      "near_bound": false,
+      "checkpoint_sha256": "abb2f33e5945a3588c66d3282fa9fd5199f9b72ad96b315f35a733d1333a7e32",
+      "inference": "symmetric",
+      "class_order": [
+        "A wins",
+        "B wins",
+        "Tie"
+      ],
+      "calibration_sha256": "217dc0509f689d5d82818c48bfd658e0ba8aeb0cffd2ddda8cf184f5ea28fe68"
+    }
+  },
+  "frozen_references": {
+    "M0": {
+      "probabilities": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "temperature": 1.0
+    },
+    "M1": {
+      "probabilities": [
+        0.3490875872718968,
+        0.3419100854775214,
+        0.3090023272505818
+      ],
+      "temperature": 1.0
+    }
+  },
+  "configuration_sha256": "6608b90c9ce0ddbb5b3581737052ba47549351930f2a3a645495e835f03b8f23",
+  "classical_artifacts": {
+    "vectorizer.joblib": "1cc8965b0d2c6426128b3219c332a2897ea1bf7a456419fb74990e5024763dc7",
+    "scaler.joblib": "08bfba47ca0ce967d51d2404063ce517b37790a407c4ad4e72015cf459c052e0",
+    "m2_classifier.joblib": "d319d6ea88b8b52af7aa38e93052587c9150351374e6d81204163e94ed758d14",
+    "m3_classifier.joblib": "85254847572c842cd760482881506a5bce4b707e984e44fc5cd371eaf308a3b8"
+  },
+  "baseline_reference_sha256": "8e938e0a8282cbdd0d1600089c11a25966f4bb20ce0d2e9f53677693df26cecf",
+  "source_sha256": {
+    "features.py": "7c787bf10cd4d5935b57275be25e2bf10aa4f6359b84d17d6477f23e47899a7b",
+    "preprocessing.py": "11983355126bec777070193e300d5dd4f3a8541b02bb439ac60e6ef171acae57",
+    "transformer_data.py": "a1d2dcf028a8d02f40055788fd443a3cb5ed32792f81faaef9cca01248abfb90",
+    "augmentation.py": "637902208f419d80f0a83c909f981a164cb580430a943def13a97e841f74b80c",
+    "symmetric_inference.py": "8e652ae802a325464d9de41a8482141a104a18370e1af42022960f4bc54a7c87",
+    "calibration.py": "54155f49fa04f870b4b148fc4a34a2b259a6995fe5ce6d1c1c204cb7fbd2ed8d",
+    "calibration_gpu.py": "3e750226070db7f66905e873eb4f887e71d9eee966d21578f50eec50027dd0c8",
+    "final_evaluation.py": "440561b71b06a98de776d831db77039cf393e2796acff35106298b25b077d3e6",
+    "paired_inference.py": "39e82248ae14a0a2f8bb6445910e5b00598e7e0f85c0896614b4655bea398bc7",
+    "fit_calibration.py": "5bf312163e50ea24bd012335ed7b00a54cf452cf46eff4ae2b9283e30762a71e",
+    "calibration_data.py": "88c5ff1343f6398583ec4e71e94ccdc8491e7566e9eb25895e00fcac115588db",
+    "bias_evaluation.py": "a3d43a9b773dbfa58a33b44d682f4c724712482d0226f89775ab257964819e61",
+    "paired_bootstrap.py": "d04a2416703f91daeab9ce61efe3cd995d0ce2b0145f64a92b5777b9dcd5e809"
+  }
+}

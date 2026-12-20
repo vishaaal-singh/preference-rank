@@ -1,0 +1,340 @@
+{
+  "models": {
+    "M0": {
+      "log_loss": 1.0986122886681096,
+      "accuracy": 0.34932869219293883,
+      "macro_f1": 0.17259382101836496,
+      "confusion": [
+        [
+          1405,
+          0,
+          0
+        ],
+        [
+          1375,
+          0,
+          0
+        ],
+        [
+          1242,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "A wins": {
+          "precision": 0.34932869219293883,
+          "recall": 1.0,
+          "f1": 0.5177814630550949,
+          "support": 1405
+        },
+        "B wins": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1375
+        },
+        "Tie": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1242
+        }
+      },
+      "latency": {
+        "batch_rows": 128,
+        "repetitions": 30,
+        "median_batch_ms": 0.0032000025385059416,
+        "p95_batch_ms": 0.005289999899105164
+      }
+    },
+    "M1": {
+      "log_loss": 1.0972005669506253,
+      "accuracy": 0.34932869219293883,
+      "macro_f1": 0.17259382101836496,
+      "confusion": [
+        [
+          1405,
+          0,
+          0
+        ],
+        [
+          1375,
+          0,
+          0
+        ],
+        [
+          1242,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "A wins": {
+          "precision": 0.34932869219293883,
+          "recall": 1.0,
+          "f1": 0.5177814630550949,
+          "support": 1405
+        },
+        "B wins": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1375
+        },
+        "Tie": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1242
+        }
+      },
+      "latency": {
+        "batch_rows": 128,
+        "repetitions": 30,
+        "median_batch_ms": 0.0031000017770566046,
+        "p95_batch_ms": 0.003655002728919498
+      }
+    },
+    "M2": {
+      "log_loss": 1.0480052353126936,
+      "accuracy": 0.4527598209845848,
+      "macro_f1": 0.44383988744357333,
+      "confusion": [
+        [
+          778,
+          379,
+          248
+        ],
+        [
+          464,
+          656,
+          255
+        ],
+        [
+          444,
+          411,
+          387
+        ]
+      ],
+      "per_class": {
+        "A wins": {
+          "precision": 0.46144721233689207,
+          "recall": 0.5537366548042705,
+          "f1": 0.5033969589129732,
+          "support": 1405
+        },
+        "B wins": {
+          "precision": 0.4536652835408022,
+          "recall": 0.47709090909090907,
+          "f1": 0.46508330379298124,
+          "support": 1375
+        },
+        "Tie": {
+          "precision": 0.4348314606741573,
+          "recall": 0.3115942028985507,
+          "f1": 0.3630393996247655,
+          "support": 1242
+        }
+      },
+      "selected_C": 0.1,
+      "search": [
+        {
+          "C": 0.1,
+          "iterations": [
+            35
+          ],
+          "fit_seconds": 7.055023100001563,
+          "warnings": [],
+          "log_loss": 1.0480052353126936
+        },
+        {
+          "C": 1.0,
+          "iterations": [
+            118
+          ],
+          "fit_seconds": 20.3685278999983,
+          "warnings": [],
+          "log_loss": 1.173720558780723
+        },
+        {
+          "C": 10.0,
+          "iterations": [
+            199
+          ],
+          "fit_seconds": 35.28041829999711,
+          "warnings": [],
+          "log_loss": 1.8284156899355581
+        }
+      ],
+      "scaler_fit_seconds": 0.0,
+      "latency": {
+        "batch_rows": 128,
+        "repetitions": 30,
+        "median_batch_ms": 71.31290000324952,
+        "p95_batch_ms": 118.43077999910736
+      }
+    },
+    "M3": {
+      "log_loss": 1.0410267965185946,
+      "accuracy": 0.4669318746892093,
+      "macro_f1": 0.45815469456170876,
+      "confusion": [
+        [
+          790,
+          359,
+          256
+        ],
+        [
+          444,
+          686,
+          245
+        ],
+        [
+          432,
+          408,
+          402
+        ]
+      ],
+      "per_class": {
+        "A wins": {
+          "precision": 0.47418967587034816,
+          "recall": 0.5622775800711743,
+          "f1": 0.5144903940084663,
+          "support": 1405
+        },
+        "B wins": {
+          "precision": 0.47212663454920856,
+          "recall": 0.4989090909090909,
+          "f1": 0.48514851485148514,
+          "support": 1375
+        },
+        "Tie": {
+          "precision": 0.44518272425249167,
+          "recall": 0.32367149758454106,
+          "f1": 0.3748251748251748,
+          "support": 1242
+        }
+      },
+      "selected_C": 0.1,
+      "search": [
+        {
+          "C": 0.1,
+          "iterations": [
+            104
+          ],
+          "fit_seconds": 17.306835300005332,
+          "warnings": [],
+          "log_loss": 1.0410267965185946
+        },
+        {
+          "C": 1.0,
+          "iterations": [
+            311
+          ],
+          "fit_seconds": 52.32967980000103,
+          "warnings": [],
+          "log_loss": 1.1661851149454894
+        },
+        {
+          "C": 10.0,
+          "iterations": [
+            464
+          ],
+          "fit_seconds": 76.41625619999832,
+          "warnings": [],
+          "log_loss": 1.813658838295581
+        }
+      ],
+      "scaler_fit_seconds": 0.1535239000004367,
+      "latency": {
+        "batch_rows": 128,
+        "repetitions": 30,
+        "median_batch_ms": 73.85434999741847,
+        "p95_batch_ms": 93.56782999748245
+      }
+    }
+  },
+  "matrices": {
+    "M2": {
+      "train": {
+        "shape": [
+          45977,
+          80000
+        ],
+        "nnz": 25052935,
+        "density": 0.006811268405942102,
+        "storage_mib": 286.8834800720215
+      },
+      "development": {
+        "shape": [
+          4022,
+          80000
+        ],
+        "nnz": 2216367,
+        "density": 0.006888261437095972,
+        "storage_mib": 25.379653930664062
+      }
+    },
+    "M3": {
+      "train": {
+        "shape": [
+          45977,
+          80008
+        ],
+        "nnz": 25420751,
+        "density": 0.006910577348207281,
+        "storage_mib": 291.09280014038086
+      },
+      "development": {
+        "shape": [
+          4022,
+          80008
+        ],
+        "nnz": 2248543,
+        "density": 0.006987562680827889,
+        "storage_mib": 25.747879028320312
+      }
+    }
+  },
+  "validation_partitions": {
+    "development_validation": {
+      "rows": 4022,
+      "groups": 3621,
+      "counts": [
+        1405,
+        1375,
+        1242
+      ]
+    },
+    "calibration_validation": {
+      "rows": 1724,
+      "groups": 1527,
+      "counts": [
+        602,
+        589,
+        533
+      ]
+    }
+  },
+  "train_rows": 45977,
+  "train_priors": [
+    0.3490875872718968,
+    0.3419100854775214,
+    0.3090023272505818
+  ],
+  "test_rows_reserved": 5747,
+  "vocabulary_size": 20000,
+  "vectorizer_fit_seconds": 48.34716159999516,
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "zlib": "1.3.1",
+    "blas_thread_limit": 4
+  }
+}

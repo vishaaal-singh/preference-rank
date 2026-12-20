@@ -1,0 +1,2 @@
+# Preserve exact artifact/source bytes across Git checkouts, including Windows.
+* -text

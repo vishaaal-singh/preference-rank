@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N preferencerank_standard
+#PBS -l walltime=02:00:00
+#PBS -l select=1:ncpus=4:ngpus=1:mem=16gb:centos=skylake
+#PBS -l software=PYTHON
+#PBS -j oe
+set -euo pipefail
+cd "$PR_PROJECT_DIR"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
+nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
+exec "$PR_PYTHON" -B -m src.train_transformer --config config/standard.json --checkpoint checkpoint --train train.jsonl.gz --dev development_validation.jsonl.gz --cache cache --output standard_run
